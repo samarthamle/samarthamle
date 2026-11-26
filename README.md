@@ -1,13 +1,19 @@
 <div align="center">
 
-# 👋 Hi, I'm Samarth Amale
-
-### 🚀 Aspiring Data Analyst | Data Engineer | Python Developer
-
-**Turning Raw Data into Meaningful Insights & Building Data Pipelines**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Samarth%20Amale&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20Data%20Engineer%20%7C%20Python%20Developer&descSize=20&descAlignY=60" width="100%" alt="Samarth Amale Banner"/>
 
 <a href="https://github.com/samarthamle">
-<img src="https://komarev.com/ghpvc/?username=samarthamle&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Turning+Raw+Data+into+Meaningful+Insights;Building+Data+Pipelines+with+PySpark+%26+Databricks;Creating+Interactive+Power+BI+Dashboards;B.Tech+Final+Year+%7C+Data+Science" alt="Typing SVG"/>
+</a>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=python,mysql,pandas,numpy,git,github,docker,linux,vscode,jupyter&perline=10" alt="Tech Stack"/>
+
+<br/><br/>
+
+<a href="https://github.com/samarthamle">
+  <img src="https://komarev.com/ghpvc/?username=samarthamle&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
 </a>
 
 </div>
