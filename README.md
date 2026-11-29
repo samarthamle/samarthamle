@@ -76,7 +76,15 @@ Exploratory analysis of bank marketing campaign data to understand customer subs
 🔗 [View Project](https://github.com/samarthamle/Bank-Marketing-Exploratory-Data-Analysis)
 
 
-### 4. Customers_Behavior_data_analysis-
+### 4. Flipkart Laptop Analysis – Web Scraping & EDA
+ Laptop data collection, cleaning, and exploratory analysis using Python.
+
+**Technologies:** Python | Pandas | Matplotlib | Seaborn | Requests | BeautifulSoup | Jupyter Notebook
+
+🔗 [View Project](https://github.com/samarthamle/-Flipkart-Laptop-Web-Scraping-EDA)
+
+
+### 5. Customers_Behavior_data_analysis-
 Customer Behavior Analytics & Dashboarding Overview This project is an end-to-end data analytics solution designed to analyze customer purchase patterns and review ratings.
 
 **Technologies:** Python | Pandas | EDA | Data Visualization
