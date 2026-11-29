@@ -74,10 +74,12 @@ Exploratory analysis of bank marketing campaign data to understand customer subs
 🔗 [View Project](https://github.com/samarthamle/Bank-Marketing-Exploratory-Data-Analysis)
 
 
-### 4. Restaurant Data Analysis
-Restaurant industry analysis involving cuisine combinations, ratings, pricing and service availability.
+### 4. Customers_Behavior_data_analysis-
+Customer Behavior Analytics & Dashboarding Overview This project is an end-to-end data analytics solution designed to analyze customer purchase patterns and review ratings.
 
 **Technologies:** Python | Pandas | EDA | Data Visualization
+
+🔗 [View Project](https://github.com/samarthamle/Customers_Behavior_data_analysis-.git)
 
 ---
 
