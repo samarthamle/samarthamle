@@ -61,10 +61,12 @@ Analyzing hotel booking operations, guest behavior and business performance usin
 
 🔗 [View Project](https://github.com/samarthamle/Hotel-Reservation-Operations-Analytics-SQL)
 
-### 2. Customer Behavior Analytics
-Customer behavior analysis using data cleaning, SQL and Power BI.
+### 2. BlinkIT Grocery Business Analysis – Power BI Dashboard
+Interactive Power BI dashboard for grocery sales and outlet performance analysis.
 
-**Technologies:** Python | SQL | Power BI
+**Technologies:** Power BI | Power Query | DAX | CSV Dataset
+
+🔗 [View Project](https://github.com/samarthamle/BlinkIT-PowerBI-Dashboard)
 
 ### 3. Bank Marketing Exploratory Data Analysis
 Exploratory analysis of bank marketing campaign data to understand customer subscription behavior.
