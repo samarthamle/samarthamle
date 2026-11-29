@@ -70,6 +70,8 @@ Customer behavior analysis using data cleaning, SQL and Power BI.
 Exploratory analysis of bank marketing campaign data to understand customer subscription behavior.
 
 **Technologies:** Python | Pandas | Matplotlib | Seaborn
+- [Bank Marketing Campaign – Exploratory Data Analysis](https://github.com/samarthamle/Bank-Marketing-Exploratory-Data-Analysis)
+
 
 ### 4. Restaurant Data Analysis
 Restaurant industry analysis involving cuisine combinations, ratings, pricing and service availability.
