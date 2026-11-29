@@ -102,6 +102,14 @@ An AI-powered application designed to provide placement feedback and assistance.
 
 🔗 [View Project](https://github.com/samarthamle/-AI-Placement-Feedback-Assistant)
 
+
+### 2. AI Placement Preparation Assistant
+An AI-powered interview preparation application built using LangChain, OpenRouter and Streamlit
+
+**Technologies:** Python | Streamlit | OpenRouter | Pydantic | LangChain
+
+🔗 [View Project](https://github.com/samarthamle/ai-placement-assistant)
+
 ---
 
 # 📚 Learning & Certifications
