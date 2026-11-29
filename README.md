@@ -1,178 +1,120 @@
-<div align="center">
+# 👋 Hi, I'm Samarth Amale
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Samarth%20Amale&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20Data%20Engineer%20%7C%20Python%20Developer&descSize=20&descAlignY=60" width="100%" alt="Samarth Amale Banner"/>
+### 🚀 Aspiring Data Engineer | Data Analyst | AI Enthusiast
 
-<a href="https://github.com/samarthamle">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Turning+Raw+Data+into+Meaningful+Insights;Building+Data+Pipelines+with+PySpark+%26+Databricks;Creating+Interactive+Power+BI+Dashboards;B.Tech+Final+Year+%7C+Data+Science" alt="Typing SVG"/>
-</a>
+🎓 B.Tech in Data Science | DBATU University
 
-<br/><br/>
+I am passionate about transforming raw data into meaningful insights and building scalable data solutions. I enjoy working on real-world projects involving Data Engineering, Data Analytics, and Artificial Intelligence.
 
-<img src="https://skillicons.dev/icons?i=python,mysql,pandas,numpy,git,github,docker,linux,vscode,jupyter&perline=10" alt="Tech Stack"/>
-
-<br/><br/>
-
-<a href="https://github.com/samarthamle">
-  <img src="https://komarev.com/ghpvc/?username=samarthamle&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
-</a>
-
-</div>
+- 🔭 Currently building Data Engineering projects.
+- 🌱 Learning Databricks, PySpark, SQL and ETL pipelines.
+- 💡 Interested in Data Engineering, Analytics and AI.
+- 🎯 Goal: To become a skilled Data Engineer.
 
 ---
 
-## 👨‍💻 About Me
+# 🛠️ Technical Skills
 
-- 🎓 B.Tech Final Year Student in **Data Science**.
-- 📊 Aspiring **Data Analyst & Data Engineer**.
-- 🐍 Skilled in Python, SQL, Pandas, NumPy and Data Analysis.
-- 📈 Experienced in building interactive Power BI dashboards.
-- ⚙️ Exploring Data Engineering, PySpark, Databricks and ETL pipelines.
-- 🚀 Building real-world projects in Analytics and Data Engineering.
-- 🎯 Passionate about solving business problems using data.
-
----
-
-## 🛠️ Tech Stack & Tools
-
-### 💻 Programming Languages
-<p>
-<img src="https://skillicons.dev/icons?i=python,mysql" />
-</p>
-
-### 📊 Data Analytics & Visualization
-<p>
-<img src="https://skillicons.dev/icons?i=pandas,numpy" />
-</p>
-
-**Tools:** Power BI | Microsoft Excel | Matplotlib | Seaborn | Statistics | EDA
-
-### ⚙️ Data Engineering
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux" />
-</p>
-
-**Technologies:** PySpark | Databricks | ETL Pipelines | Apache Spark
-
-### 🔧 Development Tools
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,jupyter,anaconda" />
-</p>
+| Category | Technologies |
+|---|---|
+| Programming | Python, SQL |
+| Data Engineering | Databricks, PySpark, Apache Spark, ETL |
+| Data Analytics | Pandas, NumPy, Excel, Statistics, EDA |
+| Visualization | Power BI, Matplotlib, Seaborn |
+| Database | MySQL, Delta Tables |
+| Tools | Git, GitHub, VS Code, Jupyter Notebook |
+| AI | Generative AI, Streamlit |
 
 ---
 
-## 🚀 Featured Projects
+# ⚙️ Data Engineering Projects
 
-### 1. E-Commerce Sales Data Engineering Pipeline
+### 1. Retail Sales Data Engineering Pipeline
+End-to-end retail sales pipeline using Databricks, SQL and Medallion Architecture.
 
-🔹 Developed an end-to-end data engineering pipeline.
+**Technologies:** Databricks | SQL | ETL | Medallion Architecture
 
-🔹 Implemented data processing and transformation workflows.
+🔗 [View Project](https://github.com/samarthamle/Retail_Sales_Data_Engineering_Pipeline_DE_project)
 
-🔹 Technologies: Python | PySpark | Databricks | SQL
+### 2. E-Commerce Sales Data Engineering Pipeline
+Data ingestion, transformation and analytics using Bronze, Silver and Gold architecture.
+
+**Technologies:** Databricks | Python | SQL | PySpark
 
 🔗 [View Project](https://github.com/samarthamle/E-Commerce-Sales-Data-Engineering-Pipeline)
 
-### 2. Hotel Booking Analytics – Data Engineering
+### 3. Hotel Booking Analytics – Data Engineering
+Hotel booking data engineering and analytics project.
 
-🔹 Built a data engineering project focused on hotel booking data.
-
-🔹 Explored data processing, transformation and analytical workflows.
+**Technologies:** Python | SQL | Data Engineering
 
 🔗 [View Project](https://github.com/samarthamle/Hotel-Booking-Analytics-DE-Project)
 
-### 3. Customer Behavior Analytics Dashboard
+---
 
-🔹 Performed data cleaning and analysis using Python and SQL.
+# 📊 Data Analytics Projects
 
-🔹 Developed an interactive Power BI dashboard.
+### 1. Hotel Reservation Operations Analytics
+Analyzing hotel booking operations, guest behavior and business performance using SQL.
 
-### 4. Blinkit Business Intelligence Dashboard
+**Technologies:** MySQL | SQL | Data Analysis
 
-🔹 Analyzed grocery sales and business performance.
+🔗 [View Project](https://github.com/samarthamle/Hotel-Reservation-Operations-Analytics-SQL)
 
-🔹 Created KPI cards, interactive visuals and business insights using Power BI.
+### 2. Customer Behavior Analytics
+Customer behavior analysis using data cleaning, SQL and Power BI.
 
-### 5. Hotel Reservation Operations Analytics
+**Technologies:** Python | SQL | Power BI
 
-🔹 Analyzed hotel reservations using MySQL.
+### 3. Bank Marketing Exploratory Data Analysis
+Exploratory analysis of bank marketing campaign data to understand customer subscription behavior.
 
-🔹 Explored guest behavior, stay performance and staff performance.
+**Technologies:** Python | Pandas | Matplotlib | Seaborn
+
+### 4. Restaurant Data Analysis
+Restaurant industry analysis involving cuisine combinations, ratings, pricing and service availability.
+
+**Technologies:** Python | Pandas | EDA | Data Visualization
 
 ---
 
-## 📈 GitHub Statistics
+# 🤖 AI & Machine Learning Projects
 
-<div align="center">
+### 1. AI Placement Feedback Assistant
+An AI-powered application designed to provide placement feedback and assistance.
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=samarthamle&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+**Technologies:** Python | Streamlit | Gemini API
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarthamle&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## 🔥 GitHub Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=samarthamle&theme=tokyonight&hide_border=true" />
-
-</div>
+🔗 [View Project](https://github.com/samarthamle/-AI-Placement-Feedback-Assistant)
 
 ---
 
-## 🎯 Currently Learning
+# 📚 Learning & Certifications
 
-- Advanced SQL & Python
-- PySpark & Apache Spark
-- Databricks
-- Data Engineering Architecture
-- Cloud Technologies
-- Advanced Data Analytics
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/samarth-amale-744a7325a/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://github.com/samarthamle">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://samarth-portfolio-kappa.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=vercel"/>
-</a>
-
-</div>
+- Data Analytics Training – Innomatics Research Labs
+- Data Engineering Foundation
+- Python Programming
+- SQL and Database Management
+- Power BI and Data Visualization
 
 ---
 
-<div align="center">
+# 📊 GitHub Statistics
 
-### 💡 "Data is the new oil, but insights are the real power."
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=samarthamle&show_icons=true&theme=tokyonight)
 
-**Thanks for visiting my profile! 😊**
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=samarthamle&layout=compact&theme=tokyonight)
 
-⭐ Feel free to explore my repositories and connect with me!
+---
 
-</div>
-<!--
-**samarthamle/samarthamle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🤝 Connect With Me
 
-Here are some ideas to get you started:
+📧 GitHub: [@samarthamle](https://github.com/samarthamle)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💼 LinkedIn: [Samarth Amale](https://www.linkedin.com/in/samarth-amale-744a7325a/)
+
+---
+
+⭐ Thanks for visiting my GitHub profile!
+
+**Let's Learn | Build | Grow 🚀**
