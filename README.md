@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Samarth Amale
 
-### 🚀 Aspiring Data Engineer | Data Analyst | AI Enthusiast
+### 🚀 Aspiring Data Analyst | Data Engineer | AI Enthusiast
 
 🎓 B.Tech in Data Science | DBATU University
 
