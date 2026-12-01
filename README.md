@@ -12,36 +12,40 @@ I am passionate about transforming raw data into meaningful insights and helping
 - ⚙️ Exploring ETL pipelines and modern data platforms.
 - 🎯 Career Goal: To become a skilled Data Analyst.
 
-![Profile Views](https://komarev.com/ghpvc/?username=samarthamle&color=blue&style=flat)
+
 
 ---
 
 # 🛠️ Technical Skills
 
 ### Programming & Data Analysis
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+
+
+\
+
 
 ### Data Visualization
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
+
+
+
+\
+
 
 ### Data Engineering
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-3776AB?style=for-the-badge&logo=apachespark&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+
+
+\
+
 
 ### Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+
+
+
+\
+
 
 ---
 
@@ -50,6 +54,7 @@ I am passionate about transforming raw data into meaningful insights and helping
 My primary area of interest is Data Analytics, Business Intelligence, and extracting actionable insights from data.
 
 ### 1. Amazon Sales Performance Analysis – Excel
+
 Analyzed Amazon sales data using Excel to understand sales performance and business trends.
 
 **Technologies:** Excel | Data Analysis | Data Visualization
@@ -57,6 +62,7 @@ Analyzed Amazon sales data using Excel to understand sales performance and busin
 🔗 [View Project](https://github.com/samarthamle/Amazon-Sales-Performance-Analysis-Excel)
 
 ### 2. Hotel Reservation Operations Analytics
+
 Analyzed hotel booking operations, guest behavior, stay performance, and business metrics using SQL.
 
 **Technologies:** MySQL | SQL | Data Analysis
@@ -64,6 +70,7 @@ Analyzed hotel booking operations, guest behavior, stay performance, and busines
 🔗 [View Project](https://github.com/samarthamle/Hotel-Reservation-Operations-Analytics-SQL)
 
 ### 3. BlinkIT Grocery Business Analysis – Power BI
+
 Developed an interactive dashboard to analyze grocery sales, outlet performance, product categories, and business KPIs.
 
 **Technologies:** Power BI | Power Query | DAX | Data Visualization
@@ -71,6 +78,7 @@ Developed an interactive dashboard to analyze grocery sales, outlet performance,
 🔗 [View Project](https://github.com/samarthamle/BlinkIT-PowerBI-Dashboard)
 
 ### 4. Bank Marketing – Exploratory Data Analysis
+
 Performed exploratory data analysis on bank marketing campaign data to understand customer subscription behavior and campaign performance.
 
 **Technologies:** Python | Pandas | Matplotlib | Seaborn | Statistics
@@ -78,6 +86,7 @@ Performed exploratory data analysis on bank marketing campaign data to understan
 🔗 [View Project](https://github.com/samarthamle/Bank-Marketing-Exploratory-Data-Analysis)
 
 ### 5. Flipkart Laptop Analysis – Web Scraping & EDA
+
 Collected laptop product information through web scraping and performed data cleaning and exploratory analysis.
 
 **Technologies:** Python | Pandas | Requests | BeautifulSoup | Matplotlib | Seaborn
@@ -85,6 +94,7 @@ Collected laptop product information through web scraping and performed data cle
 🔗 [View Project](https://github.com/samarthamle/-Flipkart-Laptop-Web-Scraping-EDA)
 
 ### 6. Customer Behavior Data Analysis
+
 An end-to-end analytics project focused on customer purchasing patterns, customer behavior, and review ratings.
 
 **Technologies:** Python | Pandas | EDA | Data Visualization
@@ -104,6 +114,7 @@ Explore my portfolio and projects:
 I also explore data engineering concepts and build pipelines to understand how data is ingested, transformed, validated, and prepared for analytics.
 
 ### 1. Retail Sales Data Engineering Pipeline
+
 An end-to-end retail sales data pipeline using Databricks, SQL, and Medallion Architecture.
 
 **Technologies:** Databricks | SQL | ETL | Medallion Architecture
@@ -111,6 +122,7 @@ An end-to-end retail sales data pipeline using Databricks, SQL, and Medallion Ar
 🔗 [View Project](https://github.com/samarthamle/Retail_Sales_Data_Engineering_Pipeline_DE_project)
 
 ### 2. E-Commerce Sales Data Engineering Pipeline
+
 Built a data pipeline to ingest, clean, transform, and organize e-commerce sales data using Bronze, Silver, and Gold layers.
 
 **Technologies:** Databricks | Python | SQL | PySpark | Delta Lake
@@ -118,6 +130,7 @@ Built a data pipeline to ingest, clean, transform, and organize e-commerce sales
 🔗 [View Project](https://github.com/samarthamle/E-Commerce-Sales-Data-Engineering-Pipeline)
 
 ### 3. Hotel Booking Analytics – Data Engineering
+
 A hotel booking data engineering and analytics project.
 
 **Technologies:** Python | SQL | Data Engineering
@@ -125,6 +138,7 @@ A hotel booking data engineering and analytics project.
 🔗 [View Project](https://github.com/samarthamle/Hotel-Booking-Analytics-DE-Project)
 
 ### 4. Manufacturing Production & Quality Analytics
+
 Developed an end-to-end manufacturing pipeline transforming four raw CSV datasets into production, machine performance, quality, and downtime analytics.
 
 **Technologies:** Python | PySpark | Databricks | Delta Lake | Auto Loader | Lakeflow SDP | Workflows
@@ -136,6 +150,7 @@ Developed an end-to-end manufacturing pipeline transforming four raw CSV dataset
 # 🤖 AI Projects
 
 ### 1. AI Placement Feedback Assistant
+
 An AI-powered application designed to provide placement feedback and assistance.
 
 **Technologies:** Python | Streamlit | Gemini API
@@ -143,6 +158,7 @@ An AI-powered application designed to provide placement feedback and assistance.
 🔗 [View Project](https://github.com/samarthamle/-AI-Placement-Feedback-Assistant)
 
 ### 2. AI Placement Preparation Assistant
+
 An AI-powered interview preparation application built using LangChain, OpenRouter, and Streamlit.
 
 **Technologies:** Python | Streamlit | OpenRouter | Pydantic | LangChain
@@ -163,25 +179,25 @@ An AI-powered interview preparation application built using LangChain, OpenRoute
 
 # 📈 GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=samarthamle&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+\<img src="[https://github-readme-stats.vercel.app/api?username=samarthamle&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=samarthamle\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarthamle&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=samarthamle&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=samarthamle\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
 
-<img src="https://streak-stats.demolab.com?user=samarthamle&theme=tokyonight&hide_border=true" height="165"/>
+\<img src="[https://streak-stats.demolab.com?user=samarthamle&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=samarthamle\&theme=tokyonight\&hide_border=true)" height="165" />
 
-</div>
+\</div>
 
 ---
 
-# 📈 Contribution Activity
+# 🐍 GitHub Contribution Snake
 
-<div align="center">
+\<div align="center">
 
-Check out my latest GitHub contributions and coding activity.
+\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/samarthamle/samarthamle/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/samarthamle/samarthamle/output/github-contribution-grid-snake-dark.svg)">   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/samarthamle/samarthamle/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/samarthamle/samarthamle/output/github-contribution-grid-snake.svg)">   \<img alt="GitHub Contribution Snake Animation" src="[https://raw.githubusercontent.com/samarthamle/samarthamle/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/samarthamle/samarthamle/output/github-contribution-grid-snake.svg)"> \</picture>
 
-[![GitHub Profile](https://img.shields.io/badge/View_My_Contributions-181717?style=for-the-badge&logo=github)](https://github.com/samarthamle)
+\</div>
 
 ---
 
@@ -195,10 +211,10 @@ I'm always interested in connecting with people working in Data Analytics, Busin
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ### ⭐ Thanks for visiting my GitHub profile!
 
 **Let's Learn | Build | Analyze | Grow 🚀**
 
-</div>
+\</div>
