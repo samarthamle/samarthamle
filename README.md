@@ -179,25 +179,27 @@ An AI-powered interview preparation application built using LangChain, OpenRoute
 
 # 📈 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=samarthamle&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=samarthamle\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=samarthamle&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=samarthamle&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=samarthamle\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarthamle&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 
-\<img src="[https://streak-stats.demolab.com?user=samarthamle&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=samarthamle\&theme=tokyonight\&hide_border=true)" height="165" />
-
-\</div>
+<img src="https://streak-stats.demolab.com?user=samarthamle&theme=tokyonight&hide_border=true" height="165" />
 
 ---
 
 # 🐍 GitHub Contribution Snake
 
-\<div align="center">
+<div align="center">
 
-\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/samarthamle/samarthamle/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/samarthamle/samarthamle/output/github-contribution-grid-snake-dark.svg)">   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/samarthamle/samarthamle/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/samarthamle/samarthamle/output/github-contribution-grid-snake.svg)">   \<img alt="GitHub Contribution Snake Animation" src="[https://raw.githubusercontent.com/samarthamle/samarthamle/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/samarthamle/samarthamle/output/github-contribution-grid-snake.svg)"> \</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samarthamle/samarthamle/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samarthamle/samarthamle/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/samarthamle/samarthamle/output/github-contribution-grid-snake.svg">
+</picture>
 
-\</div>
+</div>
 
 ---
 
