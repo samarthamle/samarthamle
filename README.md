@@ -50,6 +50,14 @@ Hotel booking data engineering and analytics project.
 
 🔗 [View Project](https://github.com/samarthamle/Hotel-Booking-Analytics-DE-Project)
 
+### 4. Manufacturing Production & Quality Analytics
+
+An end-to-end manufacturing data engineering pipeline transforming four raw CSV datasets into production, machine performance, quality, and downtime analytics using Databricks.
+
+**Technologies:** Python, PySpark, Databricks, Delta Lake, Auto Loader, Lakeflow Spark Declarative Pipelines (SDP), Databricks Workflows, Medallion Architecture.
+
+🔗 [View Project](https://github.com/samarthamle/Manufacturing-Production-Quality-Analytics)
+
 ---
 
 # 📊 Data Analytics Projects
