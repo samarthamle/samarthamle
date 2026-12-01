@@ -12,7 +12,7 @@ I am passionate about transforming raw data into meaningful insights and helping
 - ⚙️ Exploring ETL pipelines and modern data platforms.
 - 🎯 Career Goal: To become a skilled Data Analyst.
 
-
+![Profile Views](https://komarev.com/ghpvc/?username=samarthamle&color=blue&style=flat)
 
 ---
 
@@ -20,32 +20,32 @@ I am passionate about transforming raw data into meaningful insights and helping
 
 ### Programming & Data Analysis
 
-
-
-\
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
 ### Data Visualization
 
-
-
-\
-
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
 
 ### Data Engineering
 
-
-
-\
-
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-3776AB?style=for-the-badge&logo=apachespark&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Tools & Technologies
 
-
-
-
-\
-
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ---
 
@@ -181,11 +181,13 @@ An AI-powered interview preparation application built using LangChain, OpenRoute
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=samarthamle&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=samarthamle&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarthamle&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarthamle&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=samarthamle&theme=tokyonight&hide_border=true" height="165" />
+<img src="https://streak-stats.demolab.com?user=samarthamle&theme=tokyonight&hide_border=true" height="165" alt="GitHub contribution streak" />
+
+</div>
 
 ---
 
@@ -213,10 +215,10 @@ I'm always interested in connecting with people working in Data Analytics, Busin
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ⭐ Thanks for visiting my GitHub profile!
 
 **Let's Learn | Build | Analyze | Grow 🚀**
 
-\</div>
+</div>
