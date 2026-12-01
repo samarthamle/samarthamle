@@ -175,15 +175,14 @@ An AI-powered interview preparation application built using LangChain, OpenRoute
 
 ---
 
-# 🐍 Contribution Activity
+
+# 📈 Contribution Activity
 
 <div align="center">
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=samarthamle&theme=tokyo-night&hide_border=true)
+![Contribution Graph](https://github-act-graph.rodriaum.com/graph?username=samarthamle&theme=tokyo-night&hide_border=true)
 
 </div>
-
----
 
 # 🤝 Let's Connect
 
