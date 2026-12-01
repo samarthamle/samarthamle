@@ -179,9 +179,9 @@ An AI-powered interview preparation application built using LangChain, OpenRoute
 
 <div align="center">
 
-![Contribution Graph](https://github-act-graph.rodriaum.com/graph?username=samarthamle&theme=tokyo-night&hide_border=true)
+Check out my latest GitHub contributions and coding activity.
 
-</div>
+[![GitHub Profile](https://img.shields.io/badge/View_My_Contributions-181717?style=for-the-badge&logo=github)](https://github.com/samarthamle)
 
 ---
 
