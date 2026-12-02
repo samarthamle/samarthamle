@@ -125,7 +125,7 @@ I also explore data engineering concepts and build pipelines to understand how d
 - Automated pipeline execution using Databricks Jobs.
 - Developed a 3-page interactive Databricks AI/BI Dashboard.
 
-🔗 **[View Project on GitHub](https://github.com/samarthamle/Subscriber-Usage-Churn-Analytics)**
+🔗 **[View Project](https://github.com/samarthamle/Subscriber-Usage-Churn-Analytics)**
 
 ### 2. Retail Sales Data Engineering Pipeline
 
