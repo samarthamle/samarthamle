@@ -113,7 +113,21 @@ Explore my portfolio and projects:
 
 I also explore data engineering concepts and build pipelines to understand how data is ingested, transformed, validated, and prepared for analytics.
 
-### 1. Retail Sales Data Engineering Pipeline
+### 1. Subscriber Usage & Churn Analytics – End-to-End Data Engineering
+
+**Technologies:** Python, PySpark, Apache Spark, Databricks, Lakeflow SDP, Delta Lake, SQL
+
+- Built an end-to-end Telecom Data Engineering pipeline using Databricks and PySpark.
+- Implemented Medallion Architecture (Bronze, Silver, and Gold).
+- Ingested subscriber, plans, usage, and support ticket datasets.
+- Implemented data cleaning, deduplication, validation, and rejected-record handling.
+- Created 4 Gold-layer analytical datasets for churn, usage, revenue, and support analytics.
+- Automated pipeline execution using Databricks Jobs.
+- Developed a 3-page interactive Databricks AI/BI Dashboard.
+
+🔗 **[View Project on GitHub](https://github.com/samarthamle/Subscriber-Usage-Churn-Analytics)**
+
+### 2. Retail Sales Data Engineering Pipeline
 
 An end-to-end retail sales data pipeline using Databricks, SQL, and Medallion Architecture.
 
